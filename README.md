@@ -68,3 +68,6 @@ source .venv/bin/activate  # macOS / Linux
 
 pip install --upgrade pip
 pip install -r requirements.txt
+
+python -m streamlit run web_app/streamlit_app.py
+
