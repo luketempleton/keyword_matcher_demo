@@ -54,7 +54,7 @@ The app consists of:
 
 ---
 
-## 📦 Installation
+## 📦 Installation & Running
 
 Clone the repository and set up a virtual environment:
 
