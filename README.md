@@ -10,7 +10,7 @@ A local Streamlit web application that allows you to:
 
 Why This Exists:
 
-This project solves a common problem: quickly filtering large opportunity datasets by thematic relevance. Instead of manual review, analysts can define themes in YAML and let the tool automatically surface matching rows using fuzzy keyword scoring. The demo here illustrates the underlying logic in a simple, self-contained web app.
+This project solves a common problem: quickly filtering large qualitative based datasets by thematic relevance. Instead of manual review, analysts can define themes in YAML and let the tool automatically surface matching rows using fuzzy keyword scoring. The demo here illustrates the underlying logic in a simple, self-contained web app.
 
 ---
 
