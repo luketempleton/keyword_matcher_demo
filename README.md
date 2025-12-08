@@ -59,8 +59,8 @@ The app consists of:
 Clone the repository and set up a virtual environment:
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/opportunity_keyword_finder_demo.git
-cd opportunity_keyword_finder_demo
+git clone https://github.com/<YOUR-USERNAME>/keyword_matcher_demo.git
+cd keyword_matcher_demo
 
 python3 -m venv .venv
 source .venv/bin/activate  # macOS / Linux
